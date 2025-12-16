@@ -19,15 +19,14 @@ Copia y pega este mensaje en Claude para empezar tu formación:
 ---
 
 ```
-Hola Claude! Soy nuevo aprendiendo a crear proyectos con IA.
+Hola Claude! Soy Juan y voy a empezar mi formación en IA.
 
-Acabo de descargar este curso de formación y quiero empezar desde cero.
 Por favor:
-
-1. Lee el archivo 00-fundamentos/README.md para entender la estructura del curso
-2. Luego lee el archivo 00-fundamentos/01-test-diagnostico.md
-3. Hazme el test diagnóstico de forma interactiva (pregunta por pregunta)
-4. Al final, dime mi perfil y cuál es mi ruta recomendada
+1. Lee el archivo CLAUDE.md para entender tu rol como mi tutor
+2. Lee el archivo 00-fundamentos/README.md para ver la estructura del curso
+3. Lee el archivo 00-fundamentos/01-test-diagnostico.md
+4. Hazme el test diagnóstico de forma interactiva (pregunta por pregunta)
+5. Al final, guarda mi resultado en el CLAUDE.md y dime mi ruta recomendada
 
 Estoy listo para empezar!
 ```
@@ -48,14 +47,19 @@ Al final, Claude te dirá:
 1. **No tengas miedo de preguntar** - Si algo no entiendes, pregúntale a Claude
 2. **Practica cada lección** - No solo leas, haz los ejercicios
 3. **Ve a tu ritmo** - No hay prisa, es mejor entender bien cada tema
-4. **Guarda tus avances** - Anota en qué lección vas
+4. **Tu progreso se guarda** - Claude actualiza el archivo CLAUDE.md con tus avances
 
-## Si Tienes Problemas
+## Comandos Útiles
 
-Puedes decirle a Claude:
-- "No entendí esto, explícamelo de otra forma"
-- "Dame un ejemplo práctico"
-- "¿Puedes hacerlo más simple?"
+En cualquier momento puedes decirle a Claude:
+
+| Comando | Qué hace |
+|---------|----------|
+| "¿En qué vamos?" | Ver tu progreso actual |
+| "Continuar" | Seguir donde quedaste |
+| "No entendí" | Que te explique de otra forma |
+| "Dame un ejemplo" | Ver ejemplos prácticos |
+| "Repasemos" | Repasar la lección anterior |
 
 ## Atajos Útiles en VS Code
 
