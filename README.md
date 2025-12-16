@@ -1,6 +1,35 @@
-# AI Project Playbook Unificado
+# AI Project Playbook - Curso de Formación
 
-**Tu Sistema Completo para Desarrollo con AI Coding Assistants**
+**Aprende a crear tus propios agentes de IA, automatizaciones y aplicaciones**
+
+---
+
+## Hola Juan!
+
+Este es tu curso personalizado para aprender a crear proyectos con IA. Está diseñado para que vayas a tu propio ritmo, desde los fundamentos hasta crear tus propias aplicaciones.
+
+---
+
+## Cómo Empezar (Primeros Pasos)
+
+### 1. Descarga este curso a tu computadora
+
+Abre una terminal (en Windows: busca "cmd" o "PowerShell") y ejecuta:
+
+```bash
+git clone https://github.com/Ginagori/formacion-juan.git
+```
+
+### 2. Abre la carpeta en VS Code
+
+```bash
+cd formacion-juan
+code .
+```
+
+### 3. Empieza el curso
+
+Ve a la carpeta `00-fundamentos/` y abre el archivo `01-test-diagnostico.md`
 
 ---
 
