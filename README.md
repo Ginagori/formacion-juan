@@ -29,7 +29,7 @@ code .
 
 ### 3. Empieza el curso
 
-Ve a la carpeta `00-fundamentos/` y abre el archivo `01-test-diagnostico.md`
+**Abre el archivo [EMPEZAR-AQUI.md](EMPEZAR-AQUI.md)** - ahí están las instrucciones para iniciar tu conversación con Claude y hacer el test diagnóstico.
 
 ---
 
